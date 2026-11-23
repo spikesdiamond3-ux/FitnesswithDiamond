@@ -1,4 +1,3 @@
-```javascript
 const events = [
 
   /* MONDAY */
@@ -322,4 +321,3 @@ if (window.location.search) {
     window.location.pathname + window.location.hash
   );
 }
-```
