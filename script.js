@@ -110,7 +110,7 @@ const events = [
   },
   {
     date: "FRI, DEC 11",
-    title: "Fuerye_y_Dallas: Women's Boxing & Kickboxing",
+    title: "Fuerye_y_fierce: Women's Boxing & Kickboxing",
     category: "FITNESS",
     time: "7:30 PM",
     location: "Dallas, TX",
