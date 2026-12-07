@@ -1,237 +1,232 @@
 
 const events = [
-  /* MONDAY, NOVEMBER 30 */
   {
-    date: "MON, NOV 30",
-    title: "Mama & Me Yogalates",
-    category: "PILATES",
-    time: "9:15 AM",
-    location: "Cheeky Monkeys, Plano, TX",
-    price: "$30",
-    description: "A movement experience for moms, grandmas, caregivers, and anyone who wants to move with their little one and connect with other women. Class packs are also available.",
-    type: "pilates",
-    link: "https://www.motheringwithgrace.org/offerings/mama-me-yogalates-cheeky-monkeys"
-  },
-  {
-    date: "MON, NOV 30",
-    title: "Outdoor Yoga with ReadySetFlow",
-    category: "YOGA",
-    time: "6:00 PM",
-    location: "Halperin Park",
-    price: "FREE",
-    description: "Enjoy an outdoor community yoga flow at Halperin Park.",
+    date: "MON, DEC 7",
+    title: "Breezy Movements: Yoga & Sound Bath",
+    category: "WELLNESS",
+    time: "8:00 AM",
+    location: "Zen Wellness",
+    price: "$25",
+    description: "Ease into the week with a yoga class and restorative sound bath.",
     type: "yoga",
-    link: "https://www.eventbrite.com/e/lets-flow-yoga-for-all-with-readysetflow-at-halperin-park-tickets-2005224304875?aff=ebdssbdestsearch&dsrp_sid=a9ae969c-32d4-4d00-9cca-af3cbf689ed0&dsrp_item_id=2005224321926"
+    link: "https://www.zenwellness-studio.com/classschedule?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAWC8QJleHRuA2FlbQExAHBkb2YCZmRpZBZROm2eVK09QwSVvDiMy_dyf36cXjtHc3J0YwZhcHBfaWQPMTI0MDI0NTc0Mjg3NDE0AAGn3CmBQ46_OOu0WyuGBWdrW8a77rTH9HBD-gW6HbKWRNrpzdXdaHfBak0PRjI_aem_JSpeZMuGDYEnFCOayjmMQQ",
+    holidayHighlight: false
   },
   {
-    date: "MON, NOV 30",
-    title: "Bfit Cardio Dance",
-    category: "FITNESS",
-    time: "7:00 PM",
-    location: "Farmers Branch, TX",
-    price: "$10",
-    description: "Get moving with an energetic cardio dance class.",
-    type: "fitness",
-    link: "https://bfitcardiodance.com/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAV5KVZleHRuA2FlbQIxMQBwZG9mAmZkaWQWUTLbXsLU1DoQrZdWkkUnHXFjuip20HNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp9huL6hpIXvzuqWAPQRKryQ9dKl6bj_XpvTZM6DzVu9W95PZHFiSXmWEBGxX_aem_61Wox5G4ZHBTPK9JP5KquQ"
-  },
-
-  /* TUESDAY, DECEMBER 1 */
-  {
-    date: "TUE, DEC 1",
-    title: "Revival Run Club: Run & Worship",
+    date: "MON, DEC 7",
+    title: "Faith in Motion Run Club: Free 5K",
     category: "RUN",
-    time: "6:45 PM",
-    location: "So Icy",
+    time: "5:30 PM",
+    location: "Texas Live",
     price: "FREE",
-    description: "Come together for fellowship, a warm-up, prayer, a community run, and worship.",
+    description: "Start your Monday with a community 5K, then stick around for the Cowboys vs. Seahawks watch party afterward.",
     type: "run",
-    link: "https://www.instagram.com/revival_run_club?cnvx=bTBpeTNhMTEwbHFm"
-  },
-
-  /* WEDNESDAY, DECEMBER 2 */
-  {
-    date: "WED, DEC 2",
-    title: "The DEC Network Pickleball Classic",
-    category: "FITNESS",
-    time: "4:30 PM",
-    location: "Farmers Branch, TX",
-    price: "SEE EVENT DETAILS",
-    description: "An afternoon of networking, pickleball, food, and drinks. All proceeds directly benefit entrepreneurs and their success in DFW. Pricing varies by tournament participation and sponsorship level.",
-    type: "fitness",
-    link: "https://www.zeffy.com/en-US/ticketing/the-dec-network-pickleball-classic-2026?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAV5HuNleHRuA2FlbQIxMQBwZG9mAmZkaWQWUTKVhqLEmwOsp1fZ0tmlNVmbsYqC3nNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABpwLirMrglz9Q56T_ILrPvwXKuEGjn0KPEflUOcXJtodCYNLat-SluFgQ4hTk_aem_nq5GrK7G76FlUlGnyTJ83w"
-  },
-
-  /* THURSDAY, DECEMBER 3 */
-  {
-    date: "THU, DEC 3",
-    title: "Latin Fusion Dance Class with BCC & Company",
-    category: "FITNESS",
-    time: "6:30 PM",
-    location: "Kumbala Dance Studio",
-    price: "$20",
-    description: "Celebrate Carlos's birthday with a Latin Fusion dance class. Single classes and class packs are available.",
-    type: "fitness",
-    link: "https://www.bccandcompany.com/event-list"
+    link: "https://www.instagram.com/faithinmotion_runclub?lqvp=eXg3Y3diYWp4MGlt",
+    holidayHighlight: false
   },
   {
-    date: "THU, DEC 3",
-    title: "Root to Rise: Kemetic Yoga Series",
+    date: "TUE, DEC 8",
+    title: "Toyota Music Factory: Yoga on the Plaza",
     category: "YOGA",
-    time: "6:30 PM",
-    location: "South Dallas Culture Center",
-    price: "DONATION-BASED",
-    description: "Explore ancient practices and strong roots through Kemetic Yoga sessions designed to restore balance to the inner and outer world. Donations support Roots to Wellness programs focused on food justice, mental health, and economic development.",
-    type: "yoga",
-    link: "https://www.eventbrite.com/e/root-rise-kemetic-yoga-with-ali-1st-thursdays-sept-may-tickets-1996762178427?aff=oddtdtcreator&keep_tld=true"
-},
-
-  /* FRIDAY, DECEMBER 4 */
-  {
-    date: "FRI, DEC 4",
-    title: "Ugly Christmas Sweater: December Sweatiest Hour",
-    category: "FITNESS",
     time: "6:00 PM",
-    location: "Carrollton, TX",
+    location: "Toyota Music Factory, Irving",
     price: "FREE",
-    description: "Celebrate the holiday season with Adaptive Training Foundation's Ugly Christmas Sweater Party featuring a live DJ.",
-    type: "fitness",
-    link: "https://www.eventbrite.com/e/ugly-christmas-sweater-december-sweatiest-hour-tickets-2004738833818?aff=ebdssbdestsearch&dsrp_sid=37991b42-f544-4541-b5d9-5a529fe05e0a&dsrp_item_id=2004738833818"
+    description: "Take a midweek movement break with a free outdoor yoga session.",
+    type: "yoga",
+    link: "",
+    holidayHighlight: false
   },
-
-  /* SATURDAY, DECEMBER 5 */
   {
-    date: "SAT, DEC 5",
-    title: "Built 4 IT x lululemon: Run & Yoga",
+    date: "WED, DEC 9",
+    title: "Women's Walk Club: Festive Fits for December",
+    category: "WALK",
+    time: "6:00 PM",
+    location: "Las Colinas",
+    price: "FREE",
+    description: "Meet the Women's Walk Club for a festive December community walk. Wear a look that celebrates the season.",
+    type: "run",
+    link: "https://www.instagram.com/womenswalkclub?knvt=MTQ3aWlqd3Z1eGZ1ag==",
+    holidayHighlight: true
+  },
+  {
+    date: "WED, DEC 9",
+    title: "Details by Keeks: Pilates & Prayers",
+    category: "PILATES",
+    time: "6:00 PM",
+    location: "Ervay Theater",
+    price: "$5",
+    description: "Enjoy 45 minutes of Pilates, devotional prayer, complimentary Alani Nu, and food and beverages available for purchase.",
+    type: "pilates",
+    link: "https://posh.vip/e/pilates-prayer-a-season-of-peace-?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAWCzYBleHRuA2FlbQIxMQBwZG9mAmZkaWQWUTkwtg1IeyVd9uIr0FmlBUwc2LtcP3NydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABpzbHxt0X9fvhZes84JRoY4m2lC06lU6E9OZWU6ffkuqDIBAscrHHk3DifxfZ_aem_e4Ew1E60xvGGGAz81L28hw",
+    holidayHighlight: false
+  },
+  {
+    date: "THU, DEC 10",
+    title: "COBA Dallas: Abs with a Twist",
     category: "FITNESS",
-    time: "7:00 AM",
-    location: "Prosper, TX",
-    price: "$10",
-    description: "A community run and yoga experience featuring lululemon gifts, a live DJ, wellness vendors, coffee, and a bounce house for kids. All proceeds support the Toliver Family Foundation.",
+    time: "6:30 PM",
+    location: "2800 Canton St, Dallas, TX 75226",
+    price: "$32.53",
+    description: "Switch up your routine with this core-focused workout at COBA Dallas.",
     type: "fitness",
-    link: "https://www.heylo.com/event/-P6K2oujPq2iV0FfZqVq?inviteId=zBAOgTUM&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAV4ZYtleHRuA2FlbQIxMQBwZG9mAmZkaWQWUTJiQeGQ-pC2fvVD7BLg8sTZAgcws3NydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp4o1kCCuXe-bovsUW-Ztsas9zXVAMI9V0wurqYM3ns76siekBIlgNudCzM2R_aem_6eBnGJRC2i-SSu0ZM37WrA"
+    link: "https://spkeasy.com/Coba-Dallas/Abs-with-a-Twist-at-COBA?eid=EVE-22U1MY",
+    holidayHighlight: false
   },
   {
-    date: "SAT, DEC 5",
-    title: "12 Days of Christmas Workout",
+    date: "FRI, DEC 11",
+    title: "Oak Cliff Pilates: DJ Mat Class",
+    category: "PILATES",
+    time: "6:00 PM",
+    location: "Greenville Studio, Dallas",
+    price: "$30",
+    description: "Get hyped for a mat class with a live DJ.",
+    type: "pilates",
+    link: "https://www.oakcliffpilates.com/events?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAWCyT9leHRuA2FlbQIxMQBwZG9mAmZkaWQWUTnwJrNtuRGEPZweWW-IBWLVBmSiQnNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABpwz5AFBkgzkA9NCgIjX_OYElpSUEoHo2WvX_ekg-78sz3kzzpZws7rMAohTi_aem_q49ZGIjxhqK_HfIQk8726g",
+    holidayHighlight: false
+  },
+  {
+    date: "FRI, DEC 11",
+    title: "The Sculpt Squad: Sculpt & Give",
+    category: "FITNESS",
+    time: "6:30 PM",
+    location: "Dallas, TX",
+    price: "$15",
+    description: "Enjoy a 50-minute full-body workout with grip socks and small treats. Bring one new, unwrapped toy; donations will benefit Dallas LIFE Homeless Shelter.",
+    type: "fitness",
+    link: "https://www.eventbrite.com/e/15-in-studio-sculpt-workout-toy-drive-tickets-2005626475779?aff=oddtdtcreator&keep_tld=true",
+    holidayHighlight: true
+  },
+  {
+    date: "FRI, DEC 11",
+    title: "Connect Studio DFW: Deep Stretch & Sound Bath",
+    category: "WELLNESS",
+    time: "7:15 PM",
+    location: "Dallas, TX",
+    price: "$25 drop-in",
+    description: "Unwind with 45 minutes of stretching followed by 15 minutes of sound bath.",
+    type: "yoga",
+    link: "https://www.instagram.com/connectstudiodfw?knvt=aWZodGI1anh2M2k=",
+    holidayHighlight: false
+  },
+  {
+    date: "FRI, DEC 11",
+    title: "Fuerye_y_Dallas: Women's Boxing & Kickboxing",
+    category: "FITNESS",
+    time: "7:30 PM",
+    location: "Dallas, TX",
+    price: "$15",
+    description: "Build confidence and get moving with a women's boxing and kickboxing session.",
+    type: "fitness",
+    link: "https://sweatpals.com/event/runliftbox-1a2/2026-12-11?sourceCollection=9f1bbd08-cee7-4113-bb35-b4b9d0d4c6b6&sourcePosition=1&sourceType=community_page&impressionId=13808000-b196-4ed8-bc02-1ae0478989a0&utm_source=sweatpals_web&utm_medium=community_page_9f1bbd08-cee7-4113-bb35-b4b9d0d4c6b6&utm_campaign=web_community_page&utm_content=landing",
+    holidayHighlight: false
+  },
+  {
+    date: "SAT, DEC 12",
+    title: "Knetic RX: HIIT RX",
     category: "FITNESS",
     time: "8:30 AM",
-    location: "Galleria Mall, Dallas, TX",
+    location: "Fabletics, NorthPark Center",
     price: "FREE",
-    description: "A family-friendly fitness experience led by lululemon brand ambassador Katie Cook. Enjoy inclusive fitness festivities for ages 5–95 and giveaways from the North Pole.",
+    description: "Expect explosive intervals, strategic recovery, and full-body movement. Wear Christmas colors.",
     type: "fitness",
-    link: "https://www.eventbrite.ca/e/12-days-of-christmas-workout-tickets-2004586813120?utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=wsa&aff=ebdsshwebmobile&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAV4ZE1leHRuA2FlbQIxMQBwZG9mAmZkaWQWUTKyw7KcQ7oaJ702nyXc6FGVQEQhBnNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp6srfhUW7j5n9H7KcoCq96FVUx1t8doC3UyQYgyqm7fv0sjHU9VV78U0CSwK_aem_nzM-YsRk38bFoGGl3e2KhQ"
+    link: "https://www.kneticrx.com/krxevent?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAWC1BlleHRuA2FlbQIxMQBwZG9mAmZkaWQWUTkhBRvd5El1XNs7fhQ4xb384fY4n3NydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABpweWIhDd4rMfUOzELY08XYdHOXfwAT0k7qWW3CHnysYyTt6d30_xlDPbb6Rv_aem_8mqcOAbHzqx-bkQYI6QjEA",
+    holidayHighlight: true
   },
   {
-    date: "SAT, DEC 5",
-    title: "Beginner Latin Fusion Dance Class",
-    category: "FITNESS",
-    time: "8:45 AM",
-    location: "Kumbala Dance Studio",
-    price: "$20",
-    description: "Learn the fundamentals of Latin Fusion dance with BCC & Company. Single classes and class packs are available.",
-    type: "fitness",
-    link: "https://www.bccandcompany.com/event-list"
-  },
-  {
-    date: "SAT, DEC 5",
-    title: "Trap & Burn: Core & Culture",
-    category: "FITNESS",
-    time: "9:00 AM",
-    location: "1512 Edison St, Dallas, TX",
-    price: "$17.34",
-    description: "A high-energy experience combining strength training, Pilates, and trap music. Featuring IV hydration vendors, meal prep vendors, and additional surprises.",
-    type: "fitness",
-    link: "https://www.gatekeepers.app/events/trap-and-burn?fbclid=PAVERFWAV4YL9leHRuA2FlbQIxMABwZG9mAmZkaWQWUTL4EptpXt7neY8nL5AlWkNuvB_ianNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp2v9XHIj152SKdVjOGXrGNHvcfYy7NN3QLtDuxlBE5rnAJ9E2sVHVx5zoKpW_aem_56OZFhsHC_F6hSSc7P6Xxw"
-  },
-  {
-    date: "SAT, DEC 5",
-    title: "Breathe & Brew: R&B Yoga & Pilates",
+    date: "SAT, DEC 12",
+    title: "The Reformer Room: Pilates x Soft Launch Ice Cream",
     category: "PILATES",
-    time: "9:00 AM",
-    location: "Reunion Tower, Dallas, TX",
-    price: "$65",
-    description: "Enjoy R&B yoga and Pilates with a live R&B DJ, local vendors, and a complimentary mimosa after class.",
+    time: "9:00 AM + various sessions",
+    location: "The Reformer Room, Dallas",
+    price: "Ice cream $9",
+    description: "Pair your Pilates plans with a soft-serve and yogurt bowl launch featuring a lighter, higher-protein take on ice cream.",
     type: "pilates",
-    link: "https://sweatpals.com/event/breathe-brew-dallas-edition?utm_source=user_share_fe07ef23-1310-4245-82df-c5d1687e5fe9&utm_medium=shared_link&utm_campaign=event_share&utm_content=link_in_bio&fbclid=PAdGRleAV5EzBleHRuA2FlbQIxMQBwZG9mAmZkaWQWUTLr8dXKyregoprm4rB_eAc9XVl1InNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp1jd40j0n80wA52CY0diF7aOkYedcAWKiZMNNpiKvKBiUi96C7-NpjRsAxRV_aem_2MVrAaPJhgVQ-Eo8hWW-xg"
+    link: "https://www.instagram.com/thereformerroomdallas?knvt=bWhoNzJtM2Zpcjdp",
+    holidayHighlight: false
   },
   {
-    date: "SAT, DEC 5",
-    title: "Ghost Mammoth Community Pickleball",
+    date: "SAT, DEC 12",
+    title: "Bodied by La x Chiseled by Chi: Sculpt Strength & Burn",
     category: "FITNESS",
     time: "10:00 AM",
-    location: "Garland, TX",
-    price: "FREE",
-    description: "Join a community pickleball gathering with free play, coffee, and hot chocolate provided.",
+    location: "DDD Performance",
+    price: "$30",
+    description: "A 25-minute sculpt session followed by 25 minutes of strength training. Red or green dress code.",
     type: "fitness",
-    link: "https://www.ghostmammothpbc.com/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAV4YpFleHRuA2FlbQIxMQBwZG9mAmZkaWQWUTIee3hdbd3gh4XvyGInkb0_cjY82XNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp9pW3wOrKdJlkFvQ41-ylyPRMtG6l1YFprm1aKt_0SUSo-wGEM4cYh3fsHqt_aem_r5DTYGu_l6pNbNHvOi8EiQ"
+    link: "https://www.bodiedbyla.com/store-shop/p/the-hourglass-flow-fullbody-yoga-sculpt-nypnc-bbyr8-f7nyr-j5n5l-l749l-7lkmh",
+    holidayHighlight: true
   },
   {
-    date: "SAT, DEC 5",
-    title: "Original Chop Shop x Pretty Pace Club",
-    category: "RUN",
-    time: "11:00 AM",
-    location: "Richardson, TX",
-    price: "BRING A TOY",
-    description: "Join Pretty Pace Club for a community event and support their holiday toy drive by bringing a new, unwrapped toy.",
-    type: "run",
-    link: "https://www.eventbrite.com/o/the-pretty-pace-club-121318036998?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAV5DplleHRuA2FlbQIxMQBwZG9mAmZkaWQWUTIsQXbj1WYTyLsNdFYNOtkXO2aQIXNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp4ebsUaUggFFUKBl6RjVg1UzQtDZQKEv1aPKppYcZ0wALnAArLkYen9_B3mU_aem_mWr1KFnZdwl4DEbLsfkslA"
-  },
-  {
-    date: "SAT, DEC 5",
-    title: "Northshore Trail Hike",
+    date: "SAT, DEC 12",
+    title: "AKF Dallas: Community Wellness Celebration",
     category: "WELLNESS",
-    time: "12:00 PM",
-    location: "Northshore Trail",
-    price: "FREE",
-    description: "Join Black Girl Trail Club for a three-mile community hike.",
-    type: "wellness",
-    link: "https://posh.vip/e/black-girl-trail-club-northshore-trail-hike"
+    time: "11:00 AM",
+    location: "Strauss Square, Dallas",
+    price: "$25 general admission / $100 family",
+    description: "A family-friendly celebration held in partnership with the BMW Dallas Marathon Festival, bringing together community, wellness, entertainment, and global impact.",
+    type: "yoga",
+    link: "https://tickets.akfdallas.org/events/akfdallas/2226765?fbclid=PAVERFWAWC16NleHRuA2FlbQIxMABwZG9mAmZkaWQWUTlYMq8lSu2I9KI8kGvZc8ItnpUmCXNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABpzxZAlyKYse0pZD8OYye1XDFt9r6R1ORaILMhy5ZDQeIAd5Aq71GzoSU5YF8_aem_K57tInkVy1pPb5PChrogow",
+    holidayHighlight: false
   },
   {
-    date: "SAT, DEC 5",
-    title: "Mama & Me Yogalates: Free Community Class",
-    category: "PILATES",
-    time: "12:00 PM",
-    location: "Cheeky Monkeys, Plano, TX",
-    price: "FREE",
-    description: "A community movement class for moms, grandmas, caregivers, and anyone who wants to move with their little one. Registration and a waiver are required.",
-    type: "pilates",
-    link: "https://www.motheringwithgrace.org/offerings/mama-me-yogalates-free-community-class?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAV5KHZleHRuA2FlbQIxMQBwZG9mAmZkaWQWUTJguRz0ik-LhI-ReMH6HbswJeUEp3NydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABpzdWjmRApT7CHvS07Sogzjp-C7Xmqj4Le5vVQfuG8YuJgwT9XZ4Rct8RfPz__aem_ZJEkshL0FiY3R3g2Anln2g"
-  },
-
-  /* SUNDAY, DECEMBER 6 */
-  {
-    date: "SUN, DEC 6",
-    title: "Pinkmas Pilates in the Park",
-    category: "PILATES",
-    time: "9:00 AM",
-    location: "Halperin Park, Oak Cliff",
-    price: "FREE",
-    description: "Enjoy a community Pilates class in the park hosted by Oak Cliff Pilates.",
-    type: "pilates",
-    link: "https://www.oakcliffpilates.com/events?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAV5Ha9leHRuA2FlbQIxMQBwZG9mAmZkaWQWUTJOZWUlbHEjCay6BFlyXYn_E51f33NydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABpw0rdjB2ofLaRdO_CKfW0JKbrY3Lc1OiIO_ofbOJ4BCL6j6VV_AO_CVJt6dR_aem_R1JFHcA9gF1ymZFbEDeQTA"
-  },
-  {
-    date: "SUN, DEC 6",
-    title: "Arbor Hills Hike",
+    date: "SAT, DEC 12",
+    title: "Gllow Experience Bar x Spiced Pilates: Sculpt & Glow",
     category: "WELLNESS",
     time: "11:30 AM",
-    location: "Arbor Hills Nature Preserve, Plano, TX",
-    price: "FREE",
-    description: "Explore the trails with Black Girl Trail Club on a three-mile community hike.",
-    type: "wellness",
-    link: "https://posh.vip/e/black-girl-trail-club-x-arbor-hills"
+    location: "Frisco, TX",
+    price: "$65",
+    description: "An immersive wellness experience combining intentional movement, creativity, and luxurious self-care.",
+    type: "yoga",
+    link: "https://yourgllow.com/products/sculpt-amp-glow-pilates-body-butter-experience?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAWCwQtleHRuA2FlbQIxMQBwZG9mAmZkaWQWUTm9I06wY3c16wO6UTaxzIUrIy2t8XNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp6ptfN9RP6uolA11lpGY9EciAgIYA-dD_iYL74HSn-quhqG7DXWo1QKhpp8Z_aem_9J3zbQoN1rcpiFkJuJAoiw",
+    holidayHighlight: false
   },
   {
-    date: "SUN, DEC 6",
-    title: "The Pink Country Club: Santa Edition",
+    date: "SAT, DEC 12",
+    title: "F45: HYROX Race Prep Sessions",
     category: "FITNESS",
-    time: "12:30 PM",
-    location: "PGA Frisco, Frisco, TX",
-    price: "$85",
-    description: "Enjoy a beginner-friendly golf clinic, professional instruction, range balls, practice access, an elevated social hour, raffle giveaways, and goodie bags. A festive afternoon of golf, games, and holiday fun.",
+    time: "11:30 AM",
+    location: "Dallas Arena",
+    price: "SEE EVENT DETAILS",
+    description: "Train for HYROX with exercises targeting muscular endurance, strength, fatigue, heart rate, and running under fatigue.",
     type: "fitness",
-    link: "https://sweatpals.com/event/the-pink-country-club-pt-2?utm_source=host_09b6b9eb-4211-46de-9983-17655a5c450b&utm_medium=shared_link&utm_campaign=event_share_32e525cf-3b87-4adc-b838-28af7f67bf71&fbclid=PAVERFWAV4Z8BleHRuA2FlbQIxMQBwZG9mAmZkaWQWUTKWmrvIvNnlvm7mFWIV0BK1Ka0wHnNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp0qonRwqMJEw_saZ9m7Rf-BxeNmhU0m4_5m1b2Zj992q6bHbpjE-7fWE8ytd_aem__TZwR6zioe6bNu77w_QZQA"
+    link: "https://www.hrtrainingatf45dallas.com/?utm_content=link_in_bio&fbclid=PAdGRleAWCwrNleHRuA2FlbQIxMQBwZG9mAmZkaWQWUTl9OK9jsi3o9S5fr4uqIsWBAosW_nNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp1F7e_4Br-_A_bMUMmFJbM77eYsS3QP7DFGeDz84ZQHcH3YcMq3JxfnyqBEh_aem_gq0MBA0VTEd0tt-6lAnRkA",
+    holidayHighlight: false
+  },
+  {
+    date: "SAT, DEC 12",
+    title: "Melanin Miles: Christmas Pajama Walk",
+    category: "WALK",
+    time: "6:00 PM",
+    location: "SEE SIGN-UP DETAILS",
+    price: "FREE",
+    description: "Celebrate the season with a Christmas pajama community walk. Sign-up required.",
+    type: "run",
+    link: "https://docs.google.com/forms/d/19W-ZV2ZAgEdqeIJRK6oHo-bPFYgFzWTAF1xAAvfXTDo/viewform?edit_requested=true",
+    holidayHighlight: true
+  },
+  {
+    date: "SAT, DEC 12",
+    title: "Go Outside Girlies: Walk & Talk",
+    category: "WALK",
+    time: "SEE EVENT DETAILS",
+    location: "Plano, TX",
+    price: "FREE",
+    description: "Get outside, move, and connect with the Go Outside Girlies community.",
+    type: "run",
+    link: "https://www.instagram.com/gooutside_girlies?gwpx=YXRxdWpvZmw5M250",
+    holidayHighlight: false
+  },
+  {
+    date: "SUN, DEC 13",
+    title: "Texas Pickleball: Holly Jolly Pickleball",
+    category: "SPORTS",
+    time: "3:00 PM",
+    location: "Roanoke, TX",
+    price: "$29.99",
+    description: "Bring your holiday spirit to the court for an ugly sweater contest. Santa picks the winner, who takes home a paddle.",
+    type: "sports",
+    link: "https://www.instagram.com/txpklball?bqrl=MTBsdTg4b2o3OHMwaA==",
+    holidayHighlight: true
   }
 ];
 
@@ -247,28 +242,41 @@ function renderEvents(filter = "all") {
   let filteredEvents = events;
 
   if (filter === "fitness") {
-    filteredEvents = events.filter(event => event.category === "FITNESS");
+    filteredEvents = events.filter(event =>
+      event.category === "FITNESS"
+    );
   }
 
   if (filter === "wellness") {
-    filteredEvents = events.filter(event => event.category === "WELLNESS");
+    filteredEvents = events.filter(event =>
+      event.category === "WELLNESS"
+    );
   }
 
   if (filter === "pilates") {
     filteredEvents = events.filter(event =>
-      event.category === "PILATES" || event.type === "yoga"
+      event.category === "PILATES" ||
+      event.category === "YOGA" ||
+      event.type === "yoga"
     );
   }
 
   if (filter === "run") {
     filteredEvents = events.filter(event =>
-      event.category === "RUN" || event.category === "WALK"
+      event.category === "RUN" ||
+      event.category === "WALK"
     );
   }
 
   if (filter === "free") {
     filteredEvents = events.filter(event =>
-      event.price.toUpperCase() === "FREE"
+      event.price.toUpperCase().startsWith("FREE")
+    );
+  }
+
+  if (filter === "holiday") {
+    filteredEvents = events.filter(event =>
+      event.holidayHighlight
     );
   }
 
@@ -282,12 +290,17 @@ function renderEvents(filter = "all") {
   }
 
   eventGrid.innerHTML = filteredEvents.map(event => `
-    <article class="event-card">
+    <article class="event-card ${event.holidayHighlight ? "holiday-event" : ""}">
+
       <div class="event-image ${event.type}">
         <span class="event-date">${event.date}</span>
+        ${event.holidayHighlight
+          ? '<span class="holiday-badge">HOLIDAY PICK</span>'
+          : ""}
       </div>
 
       <div class="event-body">
+
         <span class="event-category">${event.category}</span>
 
         <h3>${event.title}</h3>
@@ -307,6 +320,7 @@ function renderEvents(filter = "all") {
                </a>`
             : ""
         }
+
       </div>
     </article>
   `).join("");
@@ -314,6 +328,7 @@ function renderEvents(filter = "all") {
 
 /* Show all events when page loads */
 renderEvents();
+
 
 /* ---------------------------------
    FILTER LINKS
@@ -355,6 +370,7 @@ document.querySelectorAll("[data-filter]").forEach(link => {
   });
 });
 
+
 /* ---------------------------------
    VIEW ALL EVENTS
 --------------------------------- */
@@ -388,6 +404,7 @@ document.querySelectorAll('a[href="#events"]:not([data-filter])').forEach(link =
   });
 });
 
+
 /* ---------------------------------
    YEAR
 --------------------------------- */
@@ -397,6 +414,7 @@ const yearElement = document.getElementById("year");
 if (yearElement) {
   yearElement.textContent = new Date().getFullYear();
 }
+
 
 /* ---------------------------------
    MOBILE MENU
@@ -408,6 +426,7 @@ const mainNav = document.querySelector(".main-nav");
 if (menuToggle && mainNav) {
   menuToggle.addEventListener("click", () => {
     const isOpen = mainNav.classList.toggle("open");
+
     menuToggle.setAttribute("aria-expanded", String(isOpen));
   });
 }
@@ -421,7 +440,23 @@ document.querySelectorAll(".main-nav a").forEach(link => {
   });
 });
 
-/* Newsletter signup is handled by the Kit link/form embedded in the page. */
+
+/* ---------------------------------
+   NEWSLETTER
+--------------------------------- */
+
+const signupForm = document.getElementById("signup-form");
+
+if (signupForm) {
+  signupForm.addEventListener("submit", event => {
+    event.preventDefault();
+
+    alert(
+      "Thanks for joining the weekly finds! Newsletter signup is coming soon."
+    );
+  });
+}
+
 
 /* ---------------------------------
    CLEAN INTERNAL URLS
